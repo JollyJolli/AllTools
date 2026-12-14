@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000080" />
+    <meta
+      name="description"
+      content="Free browser tools for images. Your files. Your device. Your tools."
+    />
+    <link rel="canonical" href="https://alltools.formen.cc/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AllTools by Formen" />
+    <meta property="og:description" content="Your files. Your device. Your tools." />
+    <meta property="og:image" content="https://alltools.formen.cc/og.png" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/loading.css" />
+    <title>AllTools by Formen</title>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-screen" role="status" aria-label="Loading AllTools">
+        <div class="boot-window">
+          <div class="boot-title">
+            <span>▣ AllTools.exe</span
+            ><span class="boot-title-controls" aria-hidden="true">_ □ ×</span>
+          </div>
+          <div class="boot-body">
+            <div class="boot-brand">AllTools <small>by Formen</small></div>
+            <p>Preparing your local workspace</p>
+            <div class="boot-track" aria-hidden="true"><div class="boot-segments"></div></div>
+            <p class="boot-message" data-loading-message>Counting pixels...</p>
+            <div class="boot-rule"></div>
+            <small>Please do not unplug the Internet.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/loading.js"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

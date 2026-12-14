@@ -1,0 +1,8 @@
+AGENTS.md
+docs/PRODUCT.md
+docs/DESIGN.md
+docs/ENGINEERING.md
+dist/
+node_modules/
+test-results/
+playwright-report/

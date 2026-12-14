@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+}
+.boot-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #000080;
+  padding: 18px;
+  font-family: Tahoma, Verdana, Arial, sans-serif;
+  color: #111;
+  box-sizing: border-box;
+}
+.boot-window {
+  width: min(100%, 470px);
+  background: #c0c0c0;
+  border: 3px solid;
+  border-color: #fff #3b3b3b #3b3b3b #fff;
+  box-shadow:
+    2px 2px 0 #000,
+    8px 8px 0 #00004c;
+}
+.boot-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #000080, #1084b8);
+  color: #fff;
+  font-weight: bold;
+  padding: 5px 7px;
+  font-size: 15px;
+}
+.boot-title-controls {
+  font-family: monospace;
+  letter-spacing: 5px;
+}
+.boot-body {
+  padding: 27px 28px 21px;
+  text-align: center;
+}
+.boot-brand {
+  display: inline-block;
+  background: #000080;
+  border: 3px ridge #fff;
+  color: #ff0;
+  font:
+    bold italic 39px Arial,
+    sans-serif;
+  letter-spacing: -2px;
+  text-shadow: 3px 3px #f00;
+  padding: 8px 20px;
+}
+.boot-brand small {
+  display: block;
+  color: #fff;
+  text-shadow: none;
+  font:
+    11px Tahoma,
+    Verdana,
+    sans-serif;
+  letter-spacing: 2px;
+  text-align: right;
+}
+.boot-body p {
+  margin: 17px 0 11px;
+}
+.boot-track {
+  height: 25px;
+  border: 2px inset #fff;
+  background: #fff;
+  padding: 2px;
+  overflow: hidden;
+}
+.boot-segments {
+  height: 100%;
+  width: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    #000080 0 17px,
+    #8ca4e5 17px 19px,
+    transparent 19px 22px
+  );
+  animation: boot-travel 1.6s linear infinite;
+}
+.boot-message {
+  font:
+    13px 'Courier New',
+    monospace;
+  min-height: 18px;
+}
+.boot-rule {
+  border-top: 2px groove #fff;
+  margin: 15px 0 9px;
+}
+.boot-body > small {
+  font-size: 11px;
+  color: #444;
+}
+@keyframes boot-travel {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 44px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .boot-segments {
+    animation: none;
+    width: 100%;
+  }
+}
