@@ -47,3 +47,7 @@ Send selected or all successful outputs to the other tool in memory, no upload/d
 
 ## Menus and keyboard
 Working File/Edit/Options/Help menus in tools. Ctrl/Cmd+O choose files, Ctrl/Cmd+V paste, Ctrl/Cmd+Enter process, Ctrl/Cmd+Shift+S download, Escape close dialog or request cancel, Delete remove selected file, Ctrl/Cmd+0 reset preview zoom. Handle browser conflicts and text inputs; provide visible alternatives and Help documentation. Never fake an OS control or nonfunctional menu.
+
+## Major expansion
+
+The selected GitHub issues supersede the original two-tool scope. See [expansion status](EXPANSION.md) for implemented PDF routes, remaining work, dependency details and actual verification. No unsupported image or media codecs are enabled.

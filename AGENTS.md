@@ -1,7 +1,7 @@
 # AGENTS.md — AllTools by Formen
 
 ## Project
-AllTools is a free, open-source, browser-only utility website at https://alltools.formen.cc, repository https://github.com/JollyJolli/AllTools. Preserve the existing Apache-2.0 LICENSE. React + strict TypeScript + Vite; static hosting on Vercel. Initial release: Image Converter and Image Resizer only.
+AllTools is a free, open-source, browser-only utility website at https://alltools.formen.cc, repository https://github.com/JollyJolli/AllTools. Preserve the existing Apache-2.0 LICENSE. React + strict TypeScript + Vite; static hosting on Vercel. The major expansion authorizes image, PDF, audio and video tools specified in the selected issues; see docs/EXPANSION.md for actual implementation status.
 
 ## Source of truth
 Read the following specifications before implementing a feature; read all four for the initial build:
@@ -12,7 +12,7 @@ Read the following specifications before implementing a feature; read all four f
 These are requirements, not examples to discard. If requirements conflict, prioritize privacy, safety, and explicit product behavior. Document consequential deviations rather than silently changing the specification.
 
 ## Permanent rules
-- Process all user files on-device. No image uploads, backend processing, database, accounts, tracking, analytics, real ads, subscriptions, watermarks or artificial commercial limits.
+- Process all user files on-device. No image uploads, backend processing, database, accounts, tracking, analytics, real ads, subscriptions, automatic branding watermarks or artificial commercial limits.
 - Keep source files and outputs in volatile application memory only; never persist files, thumbnails, filenames, metadata or job history. Never modify originals. Persist only non-sensitive preferences.
 - No fictional advertisements inside any real tool. Public-facing content and ads must never reference AI. No mascot, Easter eggs or fabricated project statistics outside the obviously fictional ad concept.
 - Preserve the authentic late-1990s aesthetic; tools are clean retro desktop-style workspaces, not generic modern dashboards.

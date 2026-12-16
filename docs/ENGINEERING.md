@@ -27,3 +27,7 @@ Create/update README with setup, scripts, features, privacy, real codec support/
 ## Appearance, ads and loading
 
 Render only the Classic Internet light palette and set `color-scheme: light`, regardless of OS preference. Remove the obsolete `alltools-theme` localStorage key without touching settings or custom presets. Keep Font Awesome Free SVG icons bundled through the official React packages and individual imports; no CDN or runtime icon requests. Select three unique public-page ad IDs from the local ten-ad registry on each reload and navigation; use sessionStorage only for the previous homepage IDs to prevent consecutive identical selections. The loading screen is static first-paint HTML/CSS and a React view while tool capability probes run; neither path delays readiness artificially.
+
+## Major expansion
+
+The selected GitHub issues supersede the original two-tool scope. See [expansion status](EXPANSION.md) for implemented PDF routes, remaining work, dependency details and actual verification. No unsupported image or media codecs are enabled.

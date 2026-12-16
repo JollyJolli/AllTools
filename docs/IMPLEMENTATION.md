@@ -45,3 +45,9 @@ Verification so far: `npm run build`, `npm run typecheck`, `npm run lint`, `npm 
 Summarize implemented functionality, actual format input/output matrix, unsupported cases, tests/build/visual/browser results, privacy verification, unresolved limitations, how to run locally and how to deploy to Vercel. Distinguish tests run from tests not run. Do not claim deployed status unless explicitly authorized and completed.
 
 2026-12-14 incremental update: Removed theme selection, dark CSS and system detection; startup clears only the obsolete theme key. Added original SVG artwork for all ten registry ads, randomized distinct public-page selections and sessionStorage protection against identical consecutive homepage selections. Added first-paint and tool-capability AllTools.exe loading views with reduced-motion treatment and no simulated delay or percentage. Integrated locally bundled official Font Awesome Free React packages and interface icons. Updated product, design, engineering, architecture, README and notices. Existing incomplete advanced codecs, metadata preservation/location-only removal, broader localization, browser and memory checks remain in the backlog above.
+
+## Major expansion
+
+The selected GitHub issues supersede the original two-tool scope. See [expansion status](EXPANSION.md) for implemented PDF routes, remaining work, dependency details and actual verification. No unsupported image or media codecs are enabled.
+
+PDF continuation: Images to PDF and PDF to Images routes added, locally bundled PDF.js worker, thumbnail ordering controls and grouped splitting. Production build/TypeScript, focused PDF unit test and two Chromium smoke tests passed. See EXPANSION.md for remaining limitations and the unchanged image/media backlog.

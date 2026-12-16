@@ -23,6 +23,17 @@ import {
   type Source,
 } from './core';
 import './style.css';
+const PdfTool = React.lazy(() => import('./PdfTool'));
+const PdfRasterTool = React.lazy(() => import('./PdfRasterTool'));
+const pdfEntries = [
+  ['from-images', 'Images to PDF'],
+  ['to-images', 'PDF to Images'],
+  ['merge', 'Merge PDF'],
+  ['split', 'Split PDF'],
+  ['rotate', 'Rotate PDF Pages'],
+  ['reorder', 'Reorder PDF Pages'],
+  ['extract', 'Extract PDF Pages'],
+] as const;
 
 const adDialog = [
   "Congratulations! You've clicked on a fake ad.",
@@ -221,6 +232,17 @@ function Home() {
               <u>{t('openTool')}</u>
             </span>
           </Link>
+        </div>
+      </div>
+      <div className="directory">
+        <h2>PDF Tools</h2>
+        <div className="tooltiles">
+          {pdfEntries.map(([id, title]) => (
+            <Link className="tooltile" key={id} to={`/pdf/${id}`}>
+              <Icon name="folder" />
+              <strong>{title}</strong>
+            </Link>
+          ))}
         </div>
       </div>
       <div className="infofoot">
@@ -425,6 +447,21 @@ function App() {
     <BrowserRouter>
       <MetadataHead />
       <Routes>
+        {pdfEntries.map(([id]) => (
+          <Route
+            key={id}
+            path={`/pdf/${id}`}
+            element={
+              <React.Suspense fallback={<LoadingScreen />}>
+                {id === 'from-images' || id === 'to-images' ? (
+                  <PdfRasterTool key={id} direction={id} />
+                ) : (
+                  <PdfTool key={id} operation={id} />
+                )}
+              </React.Suspense>
+            }
+          />
+        ))}
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/privacy" element={<Privacy />} />

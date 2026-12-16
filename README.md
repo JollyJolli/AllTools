@@ -63,3 +63,9 @@ Connect this repository to a Vercel project, use the Vite preset and `npm run bu
 Vercel's [Hobby plan documentation](https://vercel.com/docs/plans/hobby) says the free plan is for non-commercial personal use, and its [limits page](https://vercel.com/docs/limits) lists current quotas. The app itself uses no image-processing server, but hosting traffic is still subject to the selected plan.
 
 Apache-2.0 licensed; see [LICENSE](LICENSE). Contributions are welcome under [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Major expansion
+
+The selected GitHub issues supersede the original two-tool scope. See [expansion status](docs/EXPANSION.md) for implemented PDF routes, remaining work, dependency details and actual verification. No unsupported image or media codecs are enabled.
+
+PDF tools now include images to PDF, PDF to PNG/JPEG, merge, split (individual pages or groups), rotate, reorder with thumbnails and keyboard/drag controls, and extract. PDF.js and its worker load locally on demand. See the expansion status for coverage and font/codec limitations.
